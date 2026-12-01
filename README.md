@@ -2,15 +2,6 @@
 
 Compagnon du TD sur le Rotliegend du Hessisches Ried. Prospect fictif : aucune donnée propriétaire Vulcan. Les étudiants réalisent les calculs et les tracés eux-mêmes, sur papier ou avec leur outil habituel. Le PDF de sujet original est fourni dans l'application. Aucun corrigé ni courbe calculée dans l'interface, pas de score.
 
-## Déployer sur Streamlit Community Cloud
-
-1. Créer un dépôt GitHub, par exemple `deep-geothermal-lab`.
-2. Décompresser l'archive et déposer **le contenu** du dossier à la racine du dépôt (y compris `.streamlit` et `.github` si possible).
-3. Ouvrir https://share.streamlit.io/ et créer une application à partir du dépôt, branche `main`, fichier `app.py`. Python 3.11 recommandé.
-4. Partager l'URL de l'application sur Moodle. Aucune clé API ni base de données requise.
-
-En local : `pip install -r requirements.txt`, puis `streamlit run app.py`.
-
 ## Pédagogie
 
 - Six modules correspondant au TD du jour : thermique, Heat in Place, incertitudes, doublet, demande/lithium et recherche bibliographique.
