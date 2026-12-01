@@ -3,6 +3,28 @@ import streamlit as st
 import matplotlib.pyplot as plt
 from model import answers, feedback
 from visuals import schematic, grid, blank_pdf
+import hmac
+
+if not st.session_state.get("authenticated", False):
+
+    st.title("🔒 Accès réservé – Géothermie M1")
+    st.info("Saisissez le mot de passe communiqué en cours.")
+
+    with st.form("login"):
+        password = st.text_input(
+            "Mot de passe",
+            type="password"
+        )
+        submitted = st.form_submit_button("Connexion")
+
+    if submitted:
+        if hmac.compare_digest(password, st.secrets["password"]):
+            st.session_state["authenticated"] = True
+            st.rerun()
+        else:
+            st.error("Mot de passe incorrect.")
+
+    st.stop()
 
 ROOT=Path(__file__).parent
 st.set_page_config(page_title='Deep Geothermal Lab | M1',page_icon='🌋',layout='wide')
