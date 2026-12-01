@@ -1,6 +1,6 @@
 # Deep Geothermal Lab — Hesse
 
-Compagnon du TD M1 non noté sur le Rotliegend du Hessisches Ried. Prospect fictif : aucune donnée propriétaire Vulcan. Les étudiants réalisent les calculs et les tracés eux-mêmes, sur papier ou avec leur outil habituel. Le PDF de sujet original est fourni dans l'application. Aucun corrigé ni courbe calculée dans l'interface, pas de score.
+Compagnon du TD sur le Rotliegend du Hessisches Ried. Prospect fictif : aucune donnée propriétaire Vulcan. Les étudiants réalisent les calculs et les tracés eux-mêmes, sur papier ou avec leur outil habituel. Le PDF de sujet original est fourni dans l'application. Aucun corrigé ni courbe calculée dans l'interface, pas de score.
 
 ## Déployer sur Streamlit Community Cloud
 
